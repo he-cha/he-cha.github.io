@@ -29,7 +29,7 @@ h1{font-size:clamp(46px,6.6vw,82px);line-height:1;letter-spacing:-.04em;color:va
 .button{display:inline-block;background:var(--green);color:#fff;border:1.5px solid var(--green);border-radius:8px;padding:13px 22px;font-weight:600;text-decoration:none}.button:hover{background:#16301f;color:#fff}
 .button.ghost{background:none;color:var(--green)}.button.ghost:hover{background:var(--sand)}
 .portrait{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 40%;border-radius:14px}
-#work h2{margin-bottom:36px}
+#skills{padding-bottom:20px}#work h2{margin-bottom:36px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px}
 .project h3{margin-bottom:10px}.project p{color:var(--soft);max-width:36em}
 .pair .project h3{margin-top:24px}
@@ -56,7 +56,7 @@ h1{font-size:clamp(46px,6.6vw,82px);line-height:1;letter-spacing:-.04em;color:va
 .skills{margin-top:32px}.skills>div{display:grid;grid-template-columns:210px 1fr;gap:28px;padding-block:18px;border-top:1px solid var(--line)}
 .skills dt{font-weight:650}.skills dd{color:var(--soft)}
 .tools{display:flex;flex-wrap:wrap;gap:8px 24px}.tools li{display:flex;align-items:center;gap:8px;color:var(--ink)}.tools img{width:20px;height:20px;object-fit:contain}
-.about{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;border-top:1px solid var(--line)}
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:72px}
 .about p{color:var(--soft);margin-top:16px}.about .lead{font:500 24px/1.35 var(--head);color:var(--ink);margin-top:22px;letter-spacing:-.01em}
 .edu article{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.edu h3{font-size:21px;margin-bottom:6px}.edu p{margin-top:2px}
 .contact{background:var(--green);color:#f6eedd;padding-block:76px 28px}.contact h2{color:#fff;font-size:clamp(44px,6vw,68px)}.contact p{margin-top:14px;font-size:19px}
